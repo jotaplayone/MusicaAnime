@@ -1,0 +1,6 @@
+name: MusicaAnime
+version: '1.0'
+main: MusicaAnime
+api-version: '1.21.11'
+commands:
+  musica: {description: Canción actual}
